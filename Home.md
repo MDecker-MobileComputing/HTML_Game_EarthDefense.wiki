@@ -1,1 +1,2 @@
-Welcome to the HTML_Game_EarthDefense wiki!
+Welcome to the Wiki for the browser game "Earth Defense"
+
