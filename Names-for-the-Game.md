@@ -11,6 +11,8 @@
 * Void Sentinel
 * Astro Rampart
 
+<br>
+
 **Retro Names:**
 
 * Terra Command
@@ -38,6 +40,8 @@
 * Alien Intercept
 * Final Defense
 
+<br>
+
 **Retro / 80s Arcade**
 
 * Space Invaders: Ground Zero
@@ -50,6 +54,8 @@
 * Attack from Above
 * Landing Denied
 * Earth Alert
+
+<br>
 
 **Action-packed and dramatic**
 
@@ -64,6 +70,8 @@
 * Invasion Horizon
 * Defcon Earth
 
+<br>
+
 **Short and memorable**
 
 * Groundfire
@@ -76,6 +84,8 @@
 * Planetguard
 * Defender-X
 * Outpost Earth
+
+<br>
 
 **Focusing on the vehicle**
 
