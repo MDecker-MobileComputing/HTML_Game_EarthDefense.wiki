@@ -1,7 +1,7 @@
 Video game databases for checking whether a game title is already taken:
 
 * https://www.igdb.com/
-* ...
+* https://www.mobygames.com/
 
 
 <br>
